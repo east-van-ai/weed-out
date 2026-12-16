@@ -1,5 +1,7 @@
 # weed-out - delete everything except what you keep
 
+![CI](https://github.com/east-van-ai/weed-out/actions/workflows/ci.yaml/badge.svg)
+
 `weed-out` deletes everything in a directory tree except what you tell it
 to keep. It's `rm` turned inside out: you name what survives, and the rest
 goes.

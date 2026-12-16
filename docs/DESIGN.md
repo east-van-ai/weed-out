@@ -26,7 +26,8 @@ extra because an extra is published metadata, and `weed-out[dev]` would
 become a supported offer. A group stays in the working copy.
 
 Dev pins are exact while the runtime floor is not. A pinned `ruff`
-freezes a rule set, so local and CI agree on what counts as a failure.
+freezes its lint rules and its format style, so local and CI agree on
+what counts as a failure.
 
 ## Keep resolution
 
